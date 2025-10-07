@@ -1,0 +1,32 @@
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\bin\Debug\net8.0-windows\CAlculatrice.exe
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\bin\Debug\net8.0-windows\CAlculatrice.deps.json
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\bin\Debug\net8.0-windows\CAlculatrice.runtimeconfig.json
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\bin\Debug\net8.0-windows\CAlculatrice.dll
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\bin\Debug\net8.0-windows\CAlculatrice.pdb
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.frm_Calculatrice.resources
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.csproj.GenerateResource.cache
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.AssemblyInfoInputs.cache
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.AssemblyInfo.cs
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.csproj.CoreCompileInputs.cache
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.dll
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\refint\CAlculatrice.dll
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.pdb
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.genruntimeconfig.cache
+C:\Users\33608\source\repos\CS4_IBAUDET\CAlculatrice\obj\Debug\net8.0-windows\ref\CAlculatrice.dll
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\bin\Debug\net8.0-windows\CAlculatrice.exe
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\bin\Debug\net8.0-windows\CAlculatrice.deps.json
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\bin\Debug\net8.0-windows\CAlculatrice.runtimeconfig.json
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\bin\Debug\net8.0-windows\CAlculatrice.dll
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\bin\Debug\net8.0-windows\CAlculatrice.pdb
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.frm_Calculatrice.resources
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.csproj.GenerateResource.cache
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.AssemblyInfoInputs.cache
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.AssemblyInfo.cs
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.csproj.CoreCompileInputs.cache
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.dll
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\refint\CAlculatrice.dll
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.pdb
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\CAlculatrice.genruntimeconfig.cache
+C:\Users\33608\OneDrive\Documents\Visual Studio 2022\Templates\ProjectTemplates\C#\CAlculatrice\obj\Debug\net8.0-windows\ref\CAlculatrice.dll
